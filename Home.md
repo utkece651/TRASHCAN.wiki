@@ -1,10 +1,7 @@
 TRASHCAN Knowledge Base
 =======================
 
-Let's use this wiki to capture any useful information for the project. If you are not familiar with Markdown take a look at the [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo). If you want to clone this wiki with git use:
-```
-$ git clone https://bitbucket.org/utkece651/trashcan.git/wiki
-```
+Let's use this wiki to capture any useful information for the project. If you are not familiar with Markdown take a look at the [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo).
 
 # Helpful links
 * http://www.opensocfabric.org/home.php -- OpenSOC Fabric appears to be doing the same thing that we want to do.
@@ -19,7 +16,7 @@ $ git clone https://bitbucket.org/utkece651/trashcan.git/wiki
 * Open SoC has all of their presentations. We could use their material for Chisel and OpenSoC.
 
 ## OpenSoC
-* Doesn't use Chisel 3. OpenSoC Fabric uses Chisel 2.2.27. However it doesn't work with chisel 2 and you have to change it to chisel 3 for it to work.
+* Doesn't use Chisel 3. OpenSoC Fabric uses Chisel 2.2.27. However, it doesn't work with chisel 2 and you have to change it to chisel 3 for it to work.
 * Change chisel version to latest version.
 * Can choose dimensions of topology and number of routers for each dim.
 * Need to write a chisel function to convert custom packets to OpenSoC Flits.
